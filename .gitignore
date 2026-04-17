@@ -1,0 +1,11 @@
+.venv/
+acp_venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+output/
+vector_store/
+*.log
+.DS_Store
+Thumbs.db
